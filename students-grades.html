@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   EduHub - Students Grades
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="shell">
+   <aside>
+    <a class="logo" href="index.html">
+     <i>
+      e
+     </i>
+     EduHub
+    </a>
+    <div class="eyebrow">
+     teacher workspace
+    </div>
+    <nav>
+     <a class="button" href="teacher-dashboard.html">
+      ⌂   Dashboard
+     </a>
+     <a class="button" href="course-management.html">
+      ▤   My courses
+     </a>
+     <a class="active button" href="students-grades.html">
+      ◔   Students &amp; grades
+     </a>
+     <a class="button" href="teacher-messages.html">
+      ✉   Messages
+     </a>
+     <a class="button" href="teacher-profile.html">
+      ⚙   Profile
+     </a>
+    </nav>
+    <div class="bottom" style="margin-top:auto">
+     <small>
+      DEMO WORKSPACES
+     </small>
+     <a class="button" href="dashboard.html">
+      Student portal
+     </a>
+     <a class="button" href="teacher-dashboard.html">
+      Teacher portal
+     </a>
+     <a class="link button" href="index.html">
+      Back to website
+     </a>
+    </div>
+   </aside>
+   <div class="workspace">
+    <header class="top">
+     <small>
+      Teacher teaching portal
+     </small>
+     <div class="row">
+      <button class="link" title="Visual prototype only" type="button">
+       ♧ Notifications
+      </button>
+      <span class="avatar">
+       AS
+      </span>
+      <b>
+       Anna Smith
+      </b>
+     </div>
+    </header>
+    <main class="main">
+     <div class="row">
+      <div>
+       <h1>
+        Students &amp; grades
+       </h1>
+       <p>
+        Review student progress and pending submissions.
+       </p>
+      </div>
+     </div>
+     <section class="card">
+      <h2>
+       Enrolled students
+      </h2>
+      <div class="grid two form-grid">
+       <div>
+        <label for="students-grades-field-0">
+         Course
+        </label>
+        <select id="students-grades-field-0">
+         <option>
+          All courses
+         </option>
+         <option>
+          Introduction to Programming
+         </option>
+         <option>
+          Python for Problem Solving
+         </option>
+         <option>
+          Data Analysis with Python
+         </option>
+         <option>
+          UI/UX Design Essentials
+         </option>
+         <option>
+          Web Development
+         </option>
+         <option>
+          Algorithms: First Steps
+         </option>
+        </select>
+       </div>
+       <div>
+        <label for="students-grades-field-2">
+         Search enrolled students
+        </label>
+        <input id="students-grades-field-2" placeholder="Search enrolled students" type="text" value=""/>
+       </div>
+      </div>
+      <div class="tablewrap">
+       <table>
+        <thead>
+         <tr>
+          <th>
+           Student
+          </th>
+          <th>
+           Course
+          </th>
+          <th>
+           Completion
+          </th>
+          <th>
+           Grade
+          </th>
+          <th>
+           Status
+          </th>
+          <th>
+           Action
+          </th>
+         </tr>
+        </thead>
+        <tbody>
+         <tr>
+          <td>
+           Alex Morgan
+          </td>
+          <td>
+           Introduction to Programming
+          </td>
+          <td>
+           72%
+          </td>
+          <td>
+           85%
+          </td>
+          <td>
+           <span class="pill success">
+            In progress
+           </span>
+          </td>
+          <td>
+           <a class="button" href="student-detail.html">
+            View student
+           </a>
+          </td>
+         </tr>
+         <tr>
+          <td>
+           Maya Roberts
+          </td>
+          <td>
+           Python for Problem Solving
+          </td>
+          <td>
+           100%
+          </td>
+          <td>
+           96%
+          </td>
+          <td>
+           <span class="pill success">
+            Completed
+           </span>
+          </td>
+          <td>
+           <a class="button" href="student-detail.html">
+            View student
+           </a>
+          </td>
+         </tr>
+         <tr>
+          <td>
+           Sam Kim
+          </td>
+          <td>
+           Data Analysis with Python
+          </td>
+          <td>
+           48%
+          </td>
+          <td>
+           74%
+          </td>
+          <td>
+           <span class="pill success">
+            In progress
+           </span>
+          </td>
+          <td>
+           <a class="button" href="student-detail.html">
+            View student
+           </a>
+          </td>
+         </tr>
+         <tr>
+          <td>
+           Daniel Lee
+          </td>
+          <td>
+           UI/UX Design Essentials
+          </td>
+          <td>
+           85%
+          </td>
+          <td>
+           88%
+          </td>
+          <td>
+           <span class="pill success">
+            In progress
+           </span>
+          </td>
+          <td>
+           <a class="button" href="student-detail.html">
+            View student
+           </a>
+          </td>
+         </tr>
+        </tbody>
+       </table>
+      </div>
+     </section>
+     <section class="card">
+      <h2>
+       Pending exercise submissions
+      </h2>
+      <div class="question">
+       <div class="row">
+        <h3>
+         Alex Morgan · Programming final exercise
+        </h3>
+        <span class="pill warning">
+         Awaiting review
+        </span>
+       </div>
+       <p>
+        Submitted exercise · Review student work
+       </p>
+       <label>
+        Grade (0–100)
+       </label>
+       <input placeholder="Grade (0–100)" type="number" value=""/>
+       <label>
+        Teacher feedback
+       </label>
+       <textarea></textarea>
+       <button class="primary" title="Visual prototype only" type="button">
+        Save evaluation
+       </button>
+      </div>
+      <div class="question">
+       <div class="row">
+        <h3>
+         Maya Roberts · Functions practice
+        </h3>
+        <span class="pill warning">
+         Awaiting review
+        </span>
+       </div>
+       <p>
+        Submitted exercise · Review student work
+       </p>
+       <label>
+        Grade (0–100)
+       </label>
+       <input placeholder="Grade (0–100)" type="number" value=""/>
+       <label>
+        Teacher feedback
+       </label>
+       <textarea></textarea>
+       <button class="primary" title="Visual prototype only" type="button">
+        Save evaluation
+       </button>
+      </div>
+     </section>
+    </main>
+   </div>
+  </div>
+ </body>
+</html>

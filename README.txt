@@ -1,0 +1,1 @@
+EduHub: static HTML and CSS university project. Open index.html in your browser. All pages share style.css. Links navigate between pages; forms, filters, upload inputs and quiz results are visual examples only. No JavaScript, frameworks, backend or database.

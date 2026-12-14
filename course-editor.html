@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   EduHub - Course Editor
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="shell">
+   <aside>
+    <a class="logo" href="index.html">
+     <i>
+      e
+     </i>
+     EduHub
+    </a>
+    <div class="eyebrow">
+     teacher workspace
+    </div>
+    <nav>
+     <a class="button" href="teacher-dashboard.html">
+      ⌂   Dashboard
+     </a>
+     <a class="button active" href="course-management.html">
+      ▤   My courses
+     </a>
+     <a class="button" href="students-grades.html">
+      ◔   Students &amp; grades
+     </a>
+     <a class="button" href="teacher-messages.html">
+      ✉   Messages
+     </a>
+     <a class="button" href="teacher-profile.html">
+      ⚙   Profile
+     </a>
+    </nav>
+    <div class="bottom" style="margin-top:auto">
+     <small>
+      DEMO WORKSPACES
+     </small>
+     <a class="button" href="dashboard.html">
+      Student portal
+     </a>
+     <a class="button" href="teacher-dashboard.html">
+      Teacher portal
+     </a>
+     <a class="link button" href="index.html">
+      Back to website
+     </a>
+    </div>
+   </aside>
+   <div class="workspace">
+    <header class="top">
+     <small>
+      Teacher teaching portal
+     </small>
+     <div class="row">
+      <button class="link" title="Visual prototype only" type="button">
+       ♧ Notifications
+      </button>
+      <span class="avatar">
+       AS
+      </span>
+      <b>
+       Anna Smith
+      </b>
+     </div>
+    </header>
+    <main class="main">
+     <div class="row">
+      <div>
+       <h1>
+        Course editor
+       </h1>
+       <p>
+        Create and manage course content.
+       </p>
+      </div>
+     </div>
+     <section class="card">
+      <h2>
+       Course information
+      </h2>
+      <label>
+       Course title
+      </label>
+      <input placeholder="Course title" type="text" value="Introduction to Programming"/>
+      <label>
+       Description
+      </label>
+      <textarea>Learn fundamental programming concepts from scratch.</textarea>
+      <div class="grid two form-grid">
+       <div>
+        <label for="course-editor-field-0">
+         Category
+        </label>
+        <select id="course-editor-field-0">
+         <option>
+          Programming
+         </option>
+         <option>
+          Design
+         </option>
+         <option>
+          Data Science
+         </option>
+        </select>
+       </div>
+       <div>
+        <label for="course-editor-field-2">
+         Level
+        </label>
+        <select id="course-editor-field-2">
+         <option>
+          Beginner
+         </option>
+         <option>
+          Intermediate
+         </option>
+        </select>
+       </div>
+      </div>
+      <label>
+       Duration
+      </label>
+      <input placeholder="Duration" type="text" value="12 hours"/>
+      <label>
+       Course thumbnail
+      </label>
+      <div class="upload">
+       Upload course image
+       <input accept="image/*" type="file"/>
+      </div>
+     </section>
+     <section class="card">
+      <h2>
+       Learning objectives
+      </h2>
+      <label>
+       What students will learn
+      </label>
+      <textarea>Understand variables and data types.
+Build simple programs.</textarea>
+     </section>
+     <section class="card">
+      <h2>
+       Course modules
+      </h2>
+      <div class="line">
+       <b>
+        Module 1 · Getting started
+       </b>
+       <a class="button" href="lesson-editor.html">
+        Edit lesson
+       </a>
+      </div>
+      <div class="line">
+       Introduction to programming
+      </div>
+      <div class="line">
+       <b>
+        Module 2 · Variables and data types
+       </b>
+       <a class="button" href="lesson-editor.html">
+        Edit lesson
+       </a>
+      </div>
+      <div class="line">
+       <a class="button" href="quiz-builder.html">
+        Build quiz
+       </a>
+      </div>
+      <div class="line">
+       <button class="" title="Visual prototype only" type="button">
+        Add module
+       </button>
+      </div>
+     </section>
+     <section class="card">
+      <h2>
+       Publishing options
+      </h2>
+      <label>
+       Visibility
+      </label>
+      <select>
+       <option>
+        Draft
+       </option>
+       <option>
+        Published
+       </option>
+       <option>
+        Private
+       </option>
+      </select>
+      <button class="" title="Visual prototype only" type="button">
+       Save draft
+      </button>
+      <button class="primary" title="Visual prototype only" type="button">
+       Publish course
+      </button>
+     </section>
+    </main>
+   </div>
+  </div>
+ </body>
+</html>

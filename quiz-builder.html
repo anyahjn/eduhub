@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   EduHub - Quiz Builder
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="shell">
+   <aside>
+    <a class="logo" href="index.html">
+     <i>
+      e
+     </i>
+     EduHub
+    </a>
+    <div class="eyebrow">
+     teacher workspace
+    </div>
+    <nav>
+     <a class="button" href="teacher-dashboard.html">
+      ⌂   Dashboard
+     </a>
+     <a class="button active" href="course-management.html">
+      ▤   My courses
+     </a>
+     <a class="button" href="students-grades.html">
+      ◔   Students &amp; grades
+     </a>
+     <a class="button" href="teacher-messages.html">
+      ✉   Messages
+     </a>
+     <a class="button" href="teacher-profile.html">
+      ⚙   Profile
+     </a>
+    </nav>
+    <div class="bottom" style="margin-top:auto">
+     <small>
+      DEMO WORKSPACES
+     </small>
+     <a class="button" href="dashboard.html">
+      Student portal
+     </a>
+     <a class="button" href="teacher-dashboard.html">
+      Teacher portal
+     </a>
+     <a class="link button" href="index.html">
+      Back to website
+     </a>
+    </div>
+   </aside>
+   <div class="workspace">
+    <header class="top">
+     <small>
+      Teacher teaching portal
+     </small>
+     <div class="row">
+      <button class="link" title="Visual prototype only" type="button">
+       ♧ Notifications
+      </button>
+      <span class="avatar">
+       AS
+      </span>
+      <b>
+       Anna Smith
+      </b>
+     </div>
+    </header>
+    <main class="main">
+     <div class="row">
+      <div>
+       <h1>
+        Quiz builder
+       </h1>
+       <p>
+        Create an assessment for your students.
+       </p>
+      </div>
+     </div>
+     <section class="card">
+      <h2>
+       Quiz settings
+      </h2>
+      <label>
+       Quiz title
+      </label>
+      <input placeholder="Quiz title" type="text" value="Variables and Data Types"/>
+      <label>
+       Instructions
+      </label>
+      <textarea>Choose one answer for each question.</textarea>
+      <div class="grid two form-grid">
+       <div>
+        <label for="quiz-builder-field-0">
+         Course
+        </label>
+        <select id="quiz-builder-field-0">
+         <option>
+          Introduction to Programming
+         </option>
+        </select>
+       </div>
+       <div>
+        <label for="quiz-builder-field-2">
+         Module
+        </label>
+        <select id="quiz-builder-field-2">
+         <option>
+          Module 2: Variables and Data Types
+         </option>
+        </select>
+       </div>
+       <div>
+        <label for="quiz-builder-field-4">
+         Passing score (%)
+        </label>
+        <input id="quiz-builder-field-4" placeholder="Passing score (%)" type="number" value="75"/>
+       </div>
+       <div>
+        <label for="quiz-builder-field-6">
+         Time limit (minutes)
+        </label>
+        <input id="quiz-builder-field-6" placeholder="Time limit (minutes)" type="number" value="15"/>
+       </div>
+      </div>
+      <label>
+       Attempts allowed
+      </label>
+      <input placeholder="Attempts allowed" type="number" value="3"/>
+     </section>
+     <section class="card">
+      <h2>
+       Questions
+      </h2>
+      <div class="row">
+       <p>
+        Add and edit quiz questions.
+       </p>
+       <button title="Visual prototype only" type="button">
+        + Add question
+       </button>
+      </div>
+      <div class="question">
+       <div class="row">
+        <h3>
+         Question 1
+        </h3>
+        <button title="Visual prototype only" type="button">
+         Delete question
+        </button>
+       </div>
+       <label>
+        Question text
+       </label>
+       <textarea>Which data type stores a student’s name?</textarea>
+       <label class="option">
+        <input name="q0" type="radio" value="0"/>
+        <input aria-label="Answer 1" value="Integer"/>
+       </label>
+       <label class="option">
+        <input checked="" name="q0" type="radio" value="1"/>
+        <input aria-label="Answer 2" value="String"/>
+       </label>
+       <label class="option">
+        <input name="q0" type="radio" value="2"/>
+        <input aria-label="Answer 3" value="Boolean"/>
+       </label>
+       <label class="option">
+        <input name="q0" type="radio" value="3"/>
+        <input aria-label="Answer 4" value="Float"/>
+       </label>
+       <label>
+        Points for this question
+       </label>
+       <input placeholder="Points for this question" type="number" value="1"/>
+      </div>
+      <div class="question">
+       <div class="row">
+        <h3>
+         Question 2
+        </h3>
+        <button title="Visual prototype only" type="button">
+         Delete question
+        </button>
+       </div>
+       <label>
+        Question text
+       </label>
+       <textarea>Which value is a Boolean?</textarea>
+       <label class="option">
+        <input name="q1" type="radio" value="0"/>
+        <input aria-label="Answer 1" value="42"/>
+       </label>
+       <label class="option">
+        <input checked="" name="q1" type="radio" value="1"/>
+        <input aria-label="Answer 2" value="3.14"/>
+       </label>
+       <label class="option">
+        <input name="q1" type="radio" value="2"/>
+        <input aria-label="Answer 3" value="True"/>
+       </label>
+       <label class="option">
+        <input name="q1" type="radio" value="3"/>
+        <input aria-label="Answer 4" value="Student"/>
+       </label>
+       <label>
+        Points for this question
+       </label>
+       <input placeholder="Points for this question" type="number" value="1"/>
+      </div>
+      <small>
+       2 questions · 2 points
+      </small>
+     </section>
+     <button class="" title="Visual prototype only" type="button">
+      Save draft
+     </button>
+     <a class="button" href="quiz.html">
+      Preview
+     </a>
+     <button class="primary" title="Visual prototype only" type="button">
+      Publish quiz
+     </button>
+    </main>
+   </div>
+  </div>
+ </body>
+</html>

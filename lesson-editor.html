@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   EduHub - Lesson Editor
+  </title>
+  <link href="style.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="shell">
+   <aside>
+    <a class="logo" href="index.html">
+     <i>
+      e
+     </i>
+     EduHub
+    </a>
+    <div class="eyebrow">
+     teacher workspace
+    </div>
+    <nav>
+     <a class="button" href="teacher-dashboard.html">
+      ⌂   Dashboard
+     </a>
+     <a class="button active" href="course-management.html">
+      ▤   My courses
+     </a>
+     <a class="button" href="students-grades.html">
+      ◔   Students &amp; grades
+     </a>
+     <a class="button" href="teacher-messages.html">
+      ✉   Messages
+     </a>
+     <a class="button" href="teacher-profile.html">
+      ⚙   Profile
+     </a>
+    </nav>
+    <div class="bottom" style="margin-top:auto">
+     <small>
+      DEMO WORKSPACES
+     </small>
+     <a class="button" href="dashboard.html">
+      Student portal
+     </a>
+     <a class="button" href="teacher-dashboard.html">
+      Teacher portal
+     </a>
+     <a class="link button" href="index.html">
+      Back to website
+     </a>
+    </div>
+   </aside>
+   <div class="workspace">
+    <header class="top">
+     <small>
+      Teacher teaching portal
+     </small>
+     <div class="row">
+      <button class="link" title="Visual prototype only" type="button">
+       ♧ Notifications
+      </button>
+      <span class="avatar">
+       AS
+      </span>
+      <b>
+       Anna Smith
+      </b>
+     </div>
+    </header>
+    <main class="main">
+     <div class="row">
+      <div>
+       <h1>
+        Lesson editor
+       </h1>
+       <p>
+        Prepare lesson content and resources.
+       </p>
+      </div>
+     </div>
+     <section class="card">
+      <h2>
+       Lesson information
+      </h2>
+      <label>
+       Lesson title
+      </label>
+      <input placeholder="Lesson title" type="text" value="Linear Search"/>
+      <label>
+       Short description
+      </label>
+      <textarea>Learn how linear search works and practice finding elements in an array.</textarea>
+      <div class="grid two form-grid">
+       <div>
+        <label for="lesson-editor-field-0">
+         Module
+        </label>
+        <select id="lesson-editor-field-0">
+         <option>
+          Module 3: Searching and Sorting
+         </option>
+        </select>
+       </div>
+       <div>
+        <label for="lesson-editor-field-2">
+         Estimated duration (minutes)
+        </label>
+        <input id="lesson-editor-field-2" placeholder="Estimated duration (minutes)" type="number" value="15"/>
+       </div>
+      </div>
+     </section>
+     <section class="card">
+      <h2>
+       Video lesson
+      </h2>
+      <div class="upload">
+       Upload video
+       <input accept="video/*" type="file"/>
+      </div>
+      <video controls="" hidden="" id="videoPreview" style="width:100%">
+      </video>
+      <div class="video">
+       ▶ Video preview
+      </div>
+     </section>
+     <section class="card">
+      <h2>
+       Text lesson content
+      </h2>
+      <label>
+       Lesson text
+      </label>
+      <textarea>Linear search checks elements one by one until the target is found.
+1. Start with the first element.
+2. Compare the current element with the target.
+3. Repeat until found.</textarea>
+     </section>
+     <section class="card">
+      <h2>
+       Learning resources
+      </h2>
+      <div class="upload">
+       Add PDF or other learning materials
+       <input multiple="" type="file"/>
+      </div>
+      <div class="line">
+       linear-search-notes.pdf
+      </div>
+      <div class="line">
+       practice-exercises.zip
+      </div>
+     </section>
+     <section class="card">
+      <h2>
+       Lesson visibility
+      </h2>
+      <label>
+       <input checked="" name="visibility" type="radio"/>
+       Draft — hidden from students
+      </label>
+      <label>
+       <input name="visibility" type="radio"/>
+       Enrolled students
+      </label>
+      <label>
+       <input name="visibility" type="radio"/>
+       Public preview
+      </label>
+     </section>
+     <button class="" title="Visual prototype only" type="button">
+      Preview lesson
+     </button>
+     <button class="primary" title="Visual prototype only" type="button">
+      Save lesson
+     </button>
+     <a class="button" href="course-editor.html">
+      Back to course
+     </a>
+     <div class="notice">
+      Draft lesson. Changes are not visible to students until published.
+     </div>
+     <section class="card">
+      <h2>
+       Student preview
+      </h2>
+      <h3>
+       Linear Search
+      </h3>
+      <p>
+       Learn how linear search works.
+      </p>
+      <div class="video">
+       ▶ Lesson video
+      </div>
+     </section>
+    </main>
+   </div>
+  </div>
+ </body>
+</html>
