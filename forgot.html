@@ -1,98 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
-   EduHub - Forgot
-  </title>
-  <link href="style.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="top">
-   <a class="logo" href="index.html">
-    <i>
-     e
-    </i>
-    EduHub
-   </a>
-   <nav>
-    <a class="link button" href="index.html">
-     Home
-    </a>
-    <a class="link button" href="catalog.html">
-     Courses
-    </a>
-    <a class="link button" href="about.html">
-     About
-    </a>
-   </nav>
-   <a class="primary button" href="login.html">
-    Log in
-   </a>
-  </header>
-  <main class="public">
-   <div class="auth card">
-    <h1>
-     Reset your password
-    </h1>
-    <p>
-     Enter your email to receive a reset link.
-    </p>
-    <label>
-     Email address
-    </label>
-    <input placeholder="Email address" type="email" value=""/>
-    <button class="primary" title="Visual prototype only" type="button">
-     Send reset link
-    </button>
-    <a class="link button" href="login.html">
-     Back to login
-    </a>
-    <a class="button" href="teacher-dashboard.html">
-     Teacher demo
-    </a>
-   </div>
-  </main>
-  <footer class="footer">
-   <div>
-    <a class="logo" href="index.html">
-     <i>
-      e
-     </i>
-     EduHub
-    </a>
-    <small>
-     Learning that opens doors.
-    </small>
-   </div>
-   <div>
-    <b>
-     Explore
-    </b>
-    <br/>
-    <a class="link button" href="catalog.html">
-     Courses
-    </a>
-    <a class="link button" href="about.html">
-     About
-    </a>
-   </div>
-   <div>
-    <b>
-     Account
-    </b>
-    <br/>
-    <a class="link button" href="dashboard.html">
-     Student portal
-    </a>
-    <a class="link button" href="teacher-dashboard.html">
-     Teacher portal
-    </a>
-   </div>
-   <small>
-    © 2026 EduHub
-   </small>
-  </footer>
- </body>
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>EduHub - Forgot</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="images/edu-network.png" type="image/png">
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html">
+        <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
+      </a>
+      <nav aria-label="Main">
+        <a class="link button" href="index.html">Home</a>
+        <a class="link button" href="catalog.html">Courses</a>
+        <a class="link button" href="about.html">About</a>
+      </nav>
+      <nav class="account-nav" aria-label="Account">
+        <a class="button" href="login.html">Log in</a>
+        <a class="primary button" href="register.html">Sign up</a>
+      </nav>
+    </header>
+    <main class="public">
+      <div class="auth card">
+        <h1>Reset your password</h1>
+        <p>Enter your email to receive a reset link.</p>
+        <label for="forgot-input-0">Email address</label>
+        <input placeholder="Email address" type="email" value="" id="forgot-input-0">
+        <button class="primary" title="Visual prototype only" type="button">Send reset link</button>
+        <a class="link button" href="login.html">Back to login</a>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-content">
+        <a class="logo" href="index.html">
+          <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
+        </a>
+        <nav aria-label="Footer">
+          <a href="mailto:contact@eduhub.example">Contact us</a>
+          <a href="privacy.html">Privacy policy</a>
+        </nav>
+        <small>© 2026 EduHub</small>
+      </div>
+    </footer>
+  </body>
 </html>

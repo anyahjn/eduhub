@@ -1,229 +1,159 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
-   EduHub - Home
-  </title>
-  <link href="style.css" rel="stylesheet"/>
-  <style>
-   .category-card .pill {
-       margin-bottom: 12px;
-   }
-   .category-card h3 {
-       margin-bottom: 12px;
-   }
-   .category-card .button {
-       padding: 0;
-       text-align: left;
-   }
-  </style>
- </head>
- <body>
-  <header class="top">
-   <a class="logo" href="index.html">
-    <i>
-     e
-    </i>
-    EduHub
-   </a>
-   <nav>
-    <a class="link button" href="index.html">
-     Home
-    </a>
-    <a class="link button" href="catalog.html">
-     Courses
-    </a>
-    <a class="link button" href="about.html">
-     About
-    </a>
-   </nav>
-   <a class="primary button" href="login.html">
-    Log in
-   </a>
-  </header>
-  <main class="public">
-   <section class="hero">
-    <div>
-     <span class="pill">
-      LEARN AT YOUR OWN PACE
-     </span>
-     <h1>
-      Build your skills.
-      <br/>
-      Shape your future.
-     </h1>
-     <p>
-      Discover practical courses, learn from experienced instructors and take the next step in your education.
-     </p>
-     <a class="primary button" href="catalog.html">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>EduHub - Home</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="images/edu-network.png" type="image/png">
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html">
+        <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
+      </a>
+      <nav aria-label="Main">
+        <a class="link button" href="index.html" aria-current="page">Home</a>
+        <a class="link button" href="catalog.html">Courses</a>
+        <a class="link button" href="about.html">About</a>
+      </nav>
+      <nav class="account-nav" aria-label="Account">
+        <a class="button" href="login.html">Log in</a>
+        <a class="primary button" href="register.html">Sign up</a>
+      </nav>
+    </header>
+    <main class="public">
+      <section class="hero">
+        <div>
+          <span class="pill">LEARN AT YOUR OWN PACE</span>
+          <h1>Build your skills.<em>Shape your future.</em>
+          </h1>
+          <p>Discover practical courses, learn from experienced instructors and take the next step in your education.</p>
+          <a class="primary button" href="catalog.html">
       Explore courses
-     </a>
-    </div>
-    <div class="art hero-image">
-     <img alt="Laptop, books and a notebook for online learning" src="images/learning-hero.jpg"/>
-    </div>
-   </section>
-   <section class="section">
-    <h2>
-     Explore course categories
-    </h2>
-    <div class="grid four">
-     <div class="card category-card">
-      <span class="pill">
-       01
-      </span>
-      <h3>
-       Programming
-      </h3>
-      <a class="link button" href="catalog.html">
-       Explore →
-      </a>
-     </div>
-     <div class="card category-card">
-      <span class="pill">
-       02
-      </span>
-      <h3>
-       Design
-      </h3>
-      <a class="link button" href="catalog.html">
-       Explore →
-      </a>
-     </div>
-     <div class="card category-card">
-      <span class="pill">
-       03
-      </span>
-      <h3>
-       Data Science
-      </h3>
-      <a class="link button" href="catalog.html">
-       Explore →
-      </a>
-     </div>
-     <div class="card category-card">
-      <span class="pill">
-       04
-      </span>
-      <h3>
-       Languages
-      </h3>
-      <a class="link button" href="catalog.html">
-       Explore →
-      </a>
-     </div>
-    </div>
-   </section>
-   <section class="section">
-    <h2>
-     Popular courses
-    </h2>
-    <div class="grid">
-     <article class="card course">
-      <div class="art course-image">
-       <img alt="Introduction to Programming course illustration" src="images/programming.jpg"/>
+     <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 12h15m-6-6 6 6-6 6"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="art hero-image">
+          <img alt="A learner taking notes beside her laptop in a sunlit library" src="images/study-session.webp" fetchpriority="high">
+        </div>
+      </section>
+      <section class="section">
+        <h2>Explore course categories</h2>
+        <div class="grid four">
+          <a class="category-card" href="catalog.html">
+            <span class="category-icon">
+              <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-3 16"></path>
+              </svg>
+            </span>
+            <strong>Programming</strong>
+            <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 12h15m-6-6 6 6-6 6"></path>
+            </svg>
+          </a>
+          <a class="category-card" href="catalog.html">
+            <span class="category-icon">
+              <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="m14 4 6 6-10 10-7 1 1-7zM12 6l6 6M4 14l6 6"></path>
+              </svg>
+            </span>
+            <strong>Design</strong>
+            <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 12h15m-6-6 6 6-6 6"></path>
+            </svg>
+          </a>
+          <a class="category-card" href="catalog.html">
+            <span class="category-icon">
+              <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M4 20V11h4v9zm6 0V6h4v14zm6 0V2h4v18z"></path>
+              </svg>
+            </span>
+            <strong>Data Science</strong>
+            <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 12h15m-6-6 6 6-6 6"></path>
+            </svg>
+          </a>
+          <a class="category-card" href="catalog.html">
+            <span class="category-icon">
+              <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M3 5h13M9 2v3M5 7q3 7 9 9M14 5q-1 8-11 13m11 3 4-11 4 11m-7-3h6"></path>
+              </svg>
+            </span>
+            <strong>Languages</strong>
+            <svg class="icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M4 12h15m-6-6 6 6-6 6"></path>
+            </svg>
+          </a>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Popular courses</h2>
+        <div class="grid">
+          <article class="card course">
+            <div class="course-image">
+              <img src="images/programming.jpg" alt="" loading="lazy" width="1100" height="825">
+            </div>
+            <div class="body">
+              <span class="pill">Programming</span>
+              <h3>Introduction to Programming</h3>
+              <p>12 lessons · Beginner</p>
+              <a class="primary button" href="course-detail.html">View course</a>
+            </div>
+          </article>
+          <article class="card course">
+            <div class="course-image">
+              <img src="images/python.jpg" alt="" loading="lazy" width="1100" height="825">
+            </div>
+            <div class="body">
+              <span class="pill">Programming</span>
+              <h3>Python for Problem Solving</h3>
+              <p>18 lessons · Beginner</p>
+              <a class="primary button" href="course-detail.html">View course</a>
+            </div>
+          </article>
+          <article class="card course">
+            <div class="course-image">
+              <img src="images/data-analysis.jpg" alt="" loading="lazy" width="1100" height="825">
+            </div>
+            <div class="body">
+              <span class="pill">Data Science</span>
+              <h3>Data Analysis with Python</h3>
+              <p>14 lessons · Beginner</p>
+              <a class="primary button" href="course-detail.html">View course</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <h2>How it works</h2>
+      <div class="grid">
+        <section class="card">
+          <h2>Choose a course</h2>
+          <p>Browse the catalog by subject and experience level.</p>
+        </section>
+        <section class="card">
+          <h2>Learn at your pace</h2>
+          <p>Work through lessons and practice exercises on your own schedule.</p>
+        </section>
+        <section class="card">
+          <h2>Earn a certificate</h2>
+          <p>Finish a course and find your certificate in your student portal.</p>
+        </section>
       </div>
-      <div class="body">
-       <span class="pill">
-        Programming
-       </span>
-       <h3 style="margin-top:10px">
-        Introduction to Programming
-       </h3>
-       <p>
-        12 lessons · Beginner
-       </p>
-       <a class="primary button" href="course-detail.html">
-        View course
-       </a>
+    </main>
+    <footer class="footer">
+      <div class="footer-content">
+        <a class="logo" href="index.html">
+          <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
+        </a>
+        <nav aria-label="Footer">
+          <a href="mailto:contact@eduhub.example">Contact us</a>
+          <a href="privacy.html">Privacy policy</a>
+        </nav>
+        <small>© 2026 EduHub</small>
       </div>
-     </article>
-     <article class="card course">
-      <div class="art course-image">
-       <img alt="Python for Problem Solving course illustration" src="images/python.jpg"/>
-      </div>
-      <div class="body">
-       <span class="pill">
-        Programming
-       </span>
-       <h3 style="margin-top:10px">
-        Python for Problem Solving
-       </h3>
-       <p>
-        18 lessons · Beginner
-       </p>
-       <a class="primary button" href="course-detail.html">
-        View course
-       </a>
-      </div>
-     </article>
-     <article class="card course">
-      <div class="art course-image">
-       <img alt="Data Analysis with Python course illustration" src="images/data-analysis.jpg"/>
-      </div>
-      <div class="body">
-       <span class="pill">
-        Data Science
-       </span>
-       <h3 style="margin-top:10px">
-        Data Analysis with Python
-       </h3>
-       <p>
-        14 lessons · Beginner
-       </p>
-       <a class="primary button" href="course-detail.html">
-        View course
-       </a>
-      </div>
-     </article>
-    </div>
-   </section>
-   <h2>
-    How it works
-   </h2>
-   <div class="grid">
-    <section class="card">
-     <h2>
-      Choose a course
-     </h2>
-     <p>
-      Step 01 · Build your future with EduHub.
-     </p>
-    </section>
-    <section class="card">
-     <h2>
-      Learn at your pace
-     </h2>
-     <p>
-      Step 02 · Build your future with EduHub.
-     </p>
-    </section>
-    <section class="card">
-     <h2>
-      Earn a certificate
-     </h2>
-     <p>
-      Step 03 · Build your future with EduHub.
-     </p>
-    </section>
-   </div>
-  </main>
-  <footer class="footer">
-   <div class="footer-content">
-    <div class="footer-contact">
-     <strong>
-      Contact
-     </strong>
-     <a href="mailto:contact@eduhub.example">
-      contact@eduhub.example
-     </a>
-    </div>
-    <small>
-     © 2026 EduHub. All rights reserved.
-    </small>
-   </div>
-  </footer>
- </body>
+    </footer>
+  </body>
 </html>

@@ -1,2 +1,0 @@
-# eduhub
-Course project website

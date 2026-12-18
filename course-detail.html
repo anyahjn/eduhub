@@ -1,220 +1,138 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
-   EduHub - Course Detail
-  </title>
-  <link href="style.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="top">
-   <a class="logo" href="index.html">
-    <i>
-     e
-    </i>
-    EduHub
-   </a>
-   <nav>
-    <a class="link button" href="index.html">
-     Home
-    </a>
-    <a class="link button" href="catalog.html">
-     Courses
-    </a>
-    <a class="link button" href="about.html">
-     About
-    </a>
-   </nav>
-   <a class="primary button" href="login.html">
-    Log in
-   </a>
-  </header>
-  <main class="public">
-   <div class="row">
-    <div>
-     <h1>
-      Introduction to Programming
-     </h1>
-     <p>
-      Learn fundamental programming concepts from scratch.
-     </p>
-    </div>
-   </div>
-   <div class="split">
-    <div class="video video-poster">
-     <img alt="Course introduction illustration" src="images/programming.jpg"/>
-     <span class="video-caption">
-      Course introduction · Static preview
-     </span>
-    </div>
-    <section class="card">
-     <h2>
-      Start learning
-     </h2>
-     <span class="pill">
-      Beginner
-     </span>
-     <p>
-      12 lessons · Self-paced
-     </p>
-     <a class="primary button" href="register.html">
-      Enroll now
-     </a>
-    </section>
-   </div>
-   <section class="card">
-    <h2>
-     What you’ll learn
-    </h2>
-    <div class="line">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>EduHub - Course Detail</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="images/edu-network.png" type="image/png">
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html">
+        <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
+      </a>
+      <nav aria-label="Main">
+        <a class="link button" href="index.html">Home</a>
+        <a class="link button" href="catalog.html">Courses</a>
+        <a class="link button" href="about.html">About</a>
+      </nav>
+      <nav class="account-nav" aria-label="Account">
+        <a class="button" href="login.html">Log in</a>
+        <a class="primary button" href="register.html">Sign up</a>
+      </nav>
+    </header>
+    <main class="public">
+      <div class="row">
+        <div>
+          <h1>Introduction to Programming</h1>
+          <p>Learn fundamental programming concepts from scratch.</p>
+        </div>
+      </div>
+      <div class="split">
+        <figure class="lesson-poster">
+          <img src="images/programming.jpg" alt="Laptop displaying a programming workspace">
+          <figcaption>Course introduction</figcaption>
+        </figure>
+        <section class="card">
+          <h2>Start learning</h2>
+          <span class="pill">Beginner</span>
+          <p>12 lessons · Self-paced</p>
+          <a class="primary button" href="register.html">Enroll now</a>
+        </section>
+      </div>
+      <section class="card">
+        <h2>What you’ll learn</h2>
+        <div class="line">
      Understand variables and data types
     </div>
-    <div class="line">
+        <div class="line">
      Write conditional statements and loops
     </div>
-    <div class="line">
+        <div class="line">
      Build practical programs
     </div>
+      </section>
+      <section class="card">
+        <h2>Requirements</h2>
+        <p>No prior programming experience is required.</p>
+      </section>
+      <section class="card">
+        <h2>Course syllabus</h2>
+        <details class="line">
+          <summary>Getting started</summary>
+          <p>Video lesson · Practice exercise · Quiz</p>
+        </details>
+        <details class="line">
+          <summary>Variables and data types</summary>
+          <p>Video lesson · Practice exercise · Quiz</p>
+        </details>
+        <details class="line">
+          <summary>Conditionals and loops</summary>
+          <p>Video lesson · Practice exercise · Quiz</p>
+        </details>
+        <details class="line">
+          <summary>Functions</summary>
+          <p>Video lesson · Practice exercise · Quiz</p>
+        </details>
+      </section>
+      <section class="card">
+        <h2>Meet your instructor</h2>
+        <span class="avatar">H</span>
+    Hayk · Programming instructor
    </section>
-   <section class="card">
-    <h2>
-     Requirements
-    </h2>
-    <p>
-     No prior programming experience is required.
-    </p>
-   </section>
-   <section class="card">
-    <h2>
-     Course syllabus
-    </h2>
-    <details class="line">
-     <summary>
-      Getting started
-     </summary>
-     <p>
-      Video lesson · Practice exercise · Quiz
-     </p>
-    </details>
-    <details class="line">
-     <summary>
-      Variables and data types
-     </summary>
-     <p>
-      Video lesson · Practice exercise · Quiz
-     </p>
-    </details>
-    <details class="line">
-     <summary>
-      Conditionals and loops
-     </summary>
-     <p>
-      Video lesson · Practice exercise · Quiz
-     </p>
-    </details>
-    <details class="line">
-     <summary>
-      Functions
-     </summary>
-     <p>
-      Video lesson · Practice exercise · Quiz
-     </p>
-    </details>
-   </section>
-   <section class="card">
-    <h2>
-     Meet your instructor
-    </h2>
-    <span class="avatar">
-     AS
-    </span>
-    Anna Smith · Programming instructor
-   </section>
-   <section class="card">
-    <h2>
-     Student reviews
-    </h2>
+      <section class="card">
+        <h2>Student reviews</h2>
     ★★★★★ · Clear explanations and useful exercises.
    </section>
-   <h2>
-    Continue your learning
-   </h2>
-   <div class="grid">
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="Python for Problem Solving course illustration" src="images/python.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Programming
-      </span>
-      <h3 style="margin-top:10px">
-       Python for Problem Solving
-      </h3>
-      <p>
-       18 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="Data Analysis with Python course illustration" src="images/data-analysis.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Data Science
-      </span>
-      <h3 style="margin-top:10px">
-       Data Analysis with Python
-      </h3>
-      <p>
-       14 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="UI/UX Design Essentials course illustration" src="images/ui-ux.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Design
-      </span>
-      <h3 style="margin-top:10px">
-       UI/UX Design Essentials
-      </h3>
-      <p>
-       16 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-   </div>
-  </main>
-  <footer class="footer">
-   <div class="footer-content">
-    <div class="footer-contact">
-     <strong>
-      Contact
-     </strong>
-     <a href="mailto:contact@eduhub.example">
-      contact@eduhub.example
-     </a>
-    </div>
-    <small>
-     © 2026 EduHub. All rights reserved.
-    </small>
-   </div>
-  </footer>
- </body>
+      <h2>Continue your learning</h2>
+      <div class="grid">
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/python.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Programming</span>
+            <h3>Python for Problem Solving</h3>
+            <p>18 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/data-analysis.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Data Science</span>
+            <h3>Data Analysis with Python</h3>
+            <p>14 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/ui-ux.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Design</span>
+            <h3>UI/UX Design Essentials</h3>
+            <p>16 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="footer-content">
+        <a class="logo" href="index.html">
+          <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
+        </a>
+        <nav aria-label="Footer">
+          <a href="mailto:contact@eduhub.example">Contact us</a>
+          <a href="privacy.html">Privacy policy</a>
+        </nav>
+        <small>© 2026 EduHub</small>
+      </div>
+    </footer>
+  </body>
 </html>

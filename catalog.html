@@ -1,280 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-  <title>
-   EduHub - Catalog
-  </title>
-  <link href="style.css" rel="stylesheet"/>
- </head>
- <body>
-  <header class="top">
-   <a class="logo" href="index.html">
-    <i>
-     e
-    </i>
-    EduHub
-   </a>
-   <nav>
-    <a class="link button" href="index.html">
-     Home
-    </a>
-    <a class="link button" href="catalog.html">
-     Courses
-    </a>
-    <a class="link button" href="about.html">
-     About
-    </a>
-   </nav>
-   <a class="primary button" href="login.html">
-    Log in
-   </a>
-  </header>
-  <main class="public">
-   <div class="row">
-    <div>
-     <h1>
-      Explore courses
-     </h1>
-     <p>
-      Find the right course for your next step.
-     </p>
-    </div>
-   </div>
-   <section class="card catalog-filters">
-    <h2>
-     Find your course
-    </h2>
-    <label for="search">
-     Search courses
-    </label>
-    <input id="search" placeholder="Search courses…" type="search" value=""/>
-    <div class="grid four form-grid">
-     <div>
-      <label for="catalog-field-0">
-       Category
-      </label>
-      <select id="catalog-field-0">
-       <option>
-        All categories
-       </option>
-       <option>
-        Programming
-       </option>
-       <option>
-        Design
-       </option>
-       <option>
-        Data Science
-       </option>
-      </select>
-     </div>
-     <div>
-      <label for="catalog-field-2">
-       Level
-      </label>
-      <select id="catalog-field-2">
-       <option>
-        All levels
-       </option>
-       <option>
-        Beginner
-       </option>
-       <option>
-        Intermediate
-       </option>
-      </select>
-     </div>
-     <div>
-      <label for="catalog-field-4">
-       Sort by
-      </label>
-      <select id="catalog-field-4">
-       <option>
-        Recommended
-       </option>
-       <option>
-        Newest
-       </option>
-      </select>
-     </div>
-     <div>
-      <label for="catalog-field-6">
-       Duration
-      </label>
-      <select id="catalog-field-6">
-       <option>
-        Any duration
-       </option>
-       <option>
-        Under 10 hours
-       </option>
-      </select>
-     </div>
-    </div>
-   </section>
-   <div class="grid" id="courseList">
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="Introduction to Programming course illustration" src="images/programming.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Programming
-      </span>
-      <h3 style="margin-top:10px">
-       Introduction to Programming
-      </h3>
-      <p>
-       12 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>EduHub - Catalog</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="images/edu-network.png" type="image/png">
+  </head>
+  <body>
+    <header class="top">
+      <a class="logo" href="index.html">
+        <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
       </a>
-     </div>
-    </article>
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="Python for Problem Solving course illustration" src="images/python.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Programming
-      </span>
-      <h3 style="margin-top:10px">
-       Python for Problem Solving
-      </h3>
-      <p>
-       18 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="Data Analysis with Python course illustration" src="images/data-analysis.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Data Science
-      </span>
-      <h3 style="margin-top:10px">
-       Data Analysis with Python
-      </h3>
-      <p>
-       14 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="UI/UX Design Essentials course illustration" src="images/ui-ux.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Design
-      </span>
-      <h3 style="margin-top:10px">
-       UI/UX Design Essentials
-      </h3>
-      <p>
-       16 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="Web Development course illustration" src="images/web-development.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Programming
-      </span>
-      <h3 style="margin-top:10px">
-       Web Development
-      </h3>
-      <p>
-       20 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-    <article class="card course">
-     <div class="art course-image">
-      <img alt="Algorithms: First Steps course illustration" src="images/algorithms.jpg"/>
-     </div>
-     <div class="body">
-      <span class="pill">
-       Programming
-      </span>
-      <h3 style="margin-top:10px">
-       Algorithms: First Steps
-      </h3>
-      <p>
-       10 lessons · Beginner
-      </p>
-      <a class="primary button" href="course-detail.html">
-       View course
-      </a>
-     </div>
-    </article>
-   </div>
-   <div class="section">
-    <div class="pagination">
-     <a class="button" href="catalog.html">
-      Previous
-     </a>
-     <a class="primary button" href="catalog.html">
-      1
-     </a>
-     <a class="button" href="catalog.html">
-      2
-     </a>
-     <a class="button" href="catalog.html">
-      3
-     </a>
-     <a class="button" href="catalog.html">
-      Next
-     </a>
-    </div>
-   </div>
-   <section class="card">
-    <h2>
-     Not sure where to start?
-    </h2>
-    <p>
-     Explore courses at your own pace and find the right learning path.
-    </p>
-    <a class="primary button" href="register.html">
-     Get started
-    </a>
-   </section>
-  </main>
-  <footer class="footer">
-   <div class="footer-content">
-    <div class="footer-contact">
-     <strong>
-      Contact
-     </strong>
-     <a href="mailto:contact@eduhub.example">
-      contact@eduhub.example
-     </a>
-    </div>
-    <small>
-     © 2026 EduHub. All rights reserved.
-    </small>
-   </div>
-  </footer>
- </body>
+      <nav aria-label="Main">
+        <a class="link button" href="index.html">Home</a>
+        <a class="link button" href="catalog.html" aria-current="page">Courses</a>
+        <a class="link button" href="about.html">About</a>
+      </nav>
+      <nav class="account-nav" aria-label="Account">
+        <a class="button" href="login.html">Log in</a>
+        <a class="primary button" href="register.html">Sign up</a>
+      </nav>
+    </header>
+    <main class="public">
+      <div class="row">
+        <div>
+          <h1>Explore courses</h1>
+          <p>Find the right course for your next step.</p>
+        </div>
+      </div>
+      <section class="card catalog-filters">
+        <h2>Find your course</h2>
+        <label for="search">Search courses</label>
+        <input id="search" placeholder="Search courses…" type="search" value="">
+        <div class="grid four form-grid">
+          <div>
+            <label for="catalog-field-0">Category</label>
+            <select id="catalog-field-0">
+              <option>All categories</option>
+              <option>Programming</option>
+              <option>Design</option>
+              <option>Data Science</option>
+            </select>
+          </div>
+          <div>
+            <label for="catalog-field-2">Level</label>
+            <select id="catalog-field-2">
+              <option>All levels</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+            </select>
+          </div>
+          <div>
+            <label for="catalog-field-4">Sort by</label>
+            <select id="catalog-field-4">
+              <option>Recommended</option>
+              <option>Newest</option>
+            </select>
+          </div>
+          <div>
+            <label for="catalog-field-6">Duration</label>
+            <select id="catalog-field-6">
+              <option>Any duration</option>
+              <option>Under 10 hours</option>
+            </select>
+          </div>
+        </div>
+      </section>
+      <div class="grid" id="courseList">
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/programming.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Programming</span>
+            <h3>Introduction to Programming</h3>
+            <p>12 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/python.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Programming</span>
+            <h3>Python for Problem Solving</h3>
+            <p>18 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/data-analysis.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Data Science</span>
+            <h3>Data Analysis with Python</h3>
+            <p>14 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/ui-ux.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Design</span>
+            <h3>UI/UX Design Essentials</h3>
+            <p>16 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/web-development.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Programming</span>
+            <h3>Web Development</h3>
+            <p>20 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+        <article class="card course">
+          <div class="course-image">
+            <img src="images/algorithms.jpg" alt="" loading="lazy" width="1100" height="825">
+          </div>
+          <div class="body">
+            <span class="pill">Programming</span>
+            <h3>Algorithms: First Steps</h3>
+            <p>10 lessons · Beginner</p>
+            <a class="primary button" href="course-detail.html">View course</a>
+          </div>
+        </article>
+      </div>
+      <div class="section">
+        <div class="pagination">
+          <a class="button" href="catalog.html">Previous</a>
+          <a class="primary button" href="catalog.html">1</a>
+          <a class="button" href="catalog.html">2</a>
+          <a class="button" href="catalog.html">3</a>
+          <a class="button" href="catalog.html">Next</a>
+        </div>
+      </div>
+      <section class="card">
+        <h2>Not sure where to start?</h2>
+        <p>Explore courses at your own pace and find the right learning path.</p>
+        <a class="primary button" href="register.html">Get started</a>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="footer-content">
+        <a class="logo" href="index.html">
+          <img src="images/edu-network.png" alt="Edu Network home" width="56" height="56">
+        </a>
+        <nav aria-label="Footer">
+          <a href="mailto:contact@eduhub.example">Contact us</a>
+          <a href="privacy.html">Privacy policy</a>
+        </nav>
+        <small>© 2026 EduHub</small>
+      </div>
+    </footer>
+  </body>
 </html>
